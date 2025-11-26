@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 8px;
+}
+
+.header {
+    display: flex;
+    gap:20px;
+    border-bottom: 1px solid rgb(209, 209, 209);
+    
+}
+
+.books-container {
+    width: max(50%,700px);
+}
+
+.book {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    align-items: center;
+}
+
+.book svg{
+    width: 30px;
+}
+
+#newBookButton {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 20px;
+    background-color: rgb(117, 117, 255);
+    color: white;
+    margin-top: 20px;
+}
+
+.newBookDialog {
+    border: none;
+    height:800px;
+    width: 400px;
+    border-radius: 10px;
+    border: 1px solid rgba(163, 136, 136, 0.568);
+}
+
+.newBookForm {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
